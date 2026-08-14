@@ -1,0 +1,291 @@
+
+/* Menu */
+.main-menu ul li a {
+    --tw-text-opacity: 1;
+    color: #1A1A1A;
+}
+/* COR DO TEXTO PRINCIPAL */
+.text-mainColor {
+    --tw-text-opacity: 1;
+    color: #1A1A1A;
+}
+
+/* COR DO TEXTO */
+.hero-content p {
+    --tw-text-opacity: 1;
+    color: #1A1A1A;
+}
+
+/* SUBTITULO */
+.section-black-title h2 {
+    color: #1A1A1A;
+}
+/* TEXTO 2 */
+h2.about-pre-title {
+    color: #F5E6CA;
+}
+/* TEXTO P BRANCO */
+.about-content-part p {
+    color: #F5E6CA;
+}
+/* FUNDO 1 */
+.bg-primaryColor{
+  background-color: #F5E6CA;
+}
+
+/* Fundo da seção Sobre */
+#about,
+.about-area {
+    background-color: #1A1A1A !important;
+}
+
+/* Fundo do header em todas as paginas */
+.header-upper {
+    background-color: #F5E6CA;
+}
+
+/* Fundo do menu quando fica fixo no scroll */
+.fixed-header .header-upper {
+    background-color: #FFF3E0;
+}
+
+/* borda da imagem pessoa */
+.hero-image img {
+    border: 4px solid #F5E6CA;
+}
+
+/* Página contato */
+/* Cor dos botoes*/
+.theme-btn,
+button {
+    color: #F5E6CA;
+    background-color: #1A1A1A;
+}
+/* Cor dos botoes no hover */
+.theme-btn:hover,
+button:hover {
+    background-color: #D4AF37;
+    border-color: #D4AF37;
+    color: #1A1A1A;
+}
+
+body.contato {
+    background-color: #F5E6CA;
+}
+
+/* Fundo das secoes principais da pagina de contato */
+body.contato .single-page-hero-area,
+body.contato .contact-area,
+body.contato .main-footer {
+    background-color: #F5E6CA;
+}
+
+/* Fundo do formulario da pagina de contato */
+body.contato .contact-form-area {
+    background-color: #FFF3E0;
+}
+
+/* Fundo da coluna de informacoes ao lado do formulario */
+body.contato .contact-content-part {
+    background-color: #FFF3E0;
+}
+
+/* Cor do botao de envio da pagina de contato */
+body.contato .contact-form-area button[type="submit"] {
+    background-color: #1A1A1A;
+}
+
+/* Cor do botao de envio no hover da pagina de contato */
+body.contato .contact-form-area button[type="submit"]:hover {
+    background-color: #D4AF37;
+    border-color: #D4AF37;
+    color: #1A1A1A;
+}
+
+/* Cor dos titulos h2 da pagina de contato */
+body.contato h2 {
+    color: #1A1A1A;
+}
+
+/* Fundo da secao contato na pagina inicial */
+body:not(.contato) #contact.contact-area {
+    background-color: #F5E6CA;
+}
+
+/* Fundo do formulario da secao contato na pagina inicial */
+body:not(.contato) #contact .contact-form-area {
+    background-color: #FFF3E0;
+}
+
+/* Fundo da coluna de informacoes da secao contato na pagina inicial */
+body:not(.contato) #contact .contact-content-part {
+    background-color: #FFF3E0;
+}
+
+/* Cor do botao de envio da secao contato na pagina inicial */
+body:not(.contato) #contact .contact-form-area button[type="submit"] {
+    background-color: #1A1A1A;
+}
+
+/* Cor do botao de envio no hover da secao contato na pagina inicial */
+body:not(.contato) #contact .contact-form-area button[type="submit"]:hover {
+    background-color: #D4AF37;
+    border-color: #D4AF37;
+    color: #1A1A1A;
+}
+
+/* Cor dos titulos h2 da secao contato na pagina inicial */
+body:not(.contato) #contact h2 {
+    color: #1A1A1A;
+}
+
+/* Fundo da secao servicos na pagina inicial */
+body:not(.contato) #services.services-area {
+    background-color: #F5E6CA;
+}
+
+/* Fundo dos cards da secao servicos na pagina inicial */
+body:not(.contato) #services .service-item {
+    background-color: #FFF3E0;
+}
+
+/* Cor dos textos da secao servicos na pagina inicial */
+body:not(.contato) #services h2,
+body:not(.contato) #services h4,
+body:not(.contato) #services h5,
+body:not(.contato) #services p,
+body:not(.contato) #services i {
+    color: #1A1A1A;
+}
+
+/* Cor de destaque dos numeros da secao servicos na pagina inicial */
+body:not(.contato) #services .service-item h5 {
+    border-color: #1A1A1A;
+}
+
+/* Cor do numero pequeno no hover dos cards de servicos da pagina inicial */
+body:not(.contato) #services .service-item:hover h5 {
+    background-color: #D4AF37;
+    border-color: #D4AF37;
+    color: #1A1A1A;
+}
+
+/* Fundo geral da pagina de servicos */
+body.servico {
+    background-color: #F5E6CA;
+}
+
+/* Fundo das secoes principais da pagina de servicos */
+body.servico .single-page-hero-area,
+body.servico .services-area,
+body.servico .main-footer {
+    background-color: #F5E6CA;
+}
+
+/* Fundo dos cards da pagina de servicos */
+body.servico .service-item {
+    background-color: #FFF3E0;
+}
+
+/* Cor dos textos e icones da pagina de servicos */
+body.servico h2,
+body.servico h4,
+body.servico h5,
+body.servico p,
+body.servico i {
+    color: #1A1A1A;
+}
+
+/* Cor da borda dos numeros da pagina de servicos */
+body.servico .service-item h5 {
+    border-color: #1A1A1A;
+}
+
+/* Cor do numero pequeno no hover dos cards da pagina de servicos */
+body.servico .service-item:hover h5 {
+    background-color: #D4AF37;
+    border-color: #D4AF37;
+    color: #1A1A1A;
+}
+
+/* Pagina sobre */
+body.sobre {
+    background-color: #F5E6CA;
+}
+
+/* Fundo das secoes principais da pagina sobre */
+body.sobre .single-page-hero-area,
+body.sobre .resume-area,
+body.sobre .main-footer {
+    background-color: #F5E6CA;
+}
+
+/* Fundo dos cards da pagina sobre */
+body.sobre .resume-box {
+    background-color: #FFF3E0;
+}
+
+/* Cor dos textos dos cards da pagina sobre */
+body.sobre .resume-box h2,
+body.sobre .resume-box p,
+body.sobre .resume-box span {
+    color: #1A1A1A;
+}
+
+/* Cor clara das datas dos cards da pagina sobre */
+body.sobre .resume-box .resume-date {
+    border-color: #1A1A1A;
+    color: #FFF3E0;
+}
+
+/* Cor da data no hover dos cards da pagina sobre */
+body.sobre .resume-box:hover .resume-date {
+    background-color: #D4AF37;
+    color: #1A1A1A;
+}
+
+/* Depoimentos */
+.testimonials-area {
+    background-color: #F5E6CA;
+}
+
+.testimonials-area .section-black-title h2 {
+    color: #1A1A1A;
+}
+
+.testimonials-area .testimonial-item {
+    background-color: #FFF3E0;
+    border: 1px solid rgba(26, 26, 26, 0.14);
+    box-shadow: 0 18px 45px rgba(26, 26, 26, 0.08);
+}
+
+.testimonials-area .testimonial-item:hover {
+    border-color: #D4AF37;
+    box-shadow: 0 22px 55px rgba(26, 26, 26, 0.14);
+}
+
+.testimonials-area .testimonial-item .author img {
+    border: 3px solid #D4AF37;
+}
+
+.testimonials-area .testimonial-item .text {
+    color: #1A1A1A;
+}
+
+.testimonials-area .testimonial-item .testi-des h5 {
+    color: #1A1A1A;
+}
+
+.testimonials-area .testimonial-item .testi-des span {
+    color: #8A6F22;
+    font-weight: 500;
+}
+
+.single-page-hero-area {
+  --tw-bg-opacity: 1;
+  background-color: #F5E6CA;
+  padding-bottom: 50px;
+  padding-top: 200px;
+}
+
+/* pagina rodapé */
